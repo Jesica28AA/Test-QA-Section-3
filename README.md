@@ -40,12 +40,6 @@ Run with Playwright UI mode:
 npm run test:ui
 ```
 
-Run TypeScript checks only:
-
-```bash
-npm run typecheck
-```
-
 ## Reports
 
 The test run uses Playwright's console `list` reporter and generates an HTML report in `playwright-report/`.
